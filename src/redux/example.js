@@ -19,10 +19,10 @@ export const ExampleActions = {
     }
   },
   login: () => {
-    return dispatch({
+    return {
       type: AuthConstants.LOGIN,
       isLoggedIn: true,
-    })
+    }
   },
 }
 
